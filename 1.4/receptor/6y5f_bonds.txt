@@ -1,0 +1,8 @@
+bond <name>.514.C1 <name>.118.ND2
+bond <name>.518.C1 <name>.330.ND2
+bond <name>.514.O4 <name>.515.C1
+bond <name>.515.O4 <name>.516.C1
+bond <name>.516.O3 <name>.517.C1
+bond <name>.518.O4 <name>.519.C1
+bond <name>.519.O4 <name>.520.C1
+bond <name>.520.O3 <name>.521.C1

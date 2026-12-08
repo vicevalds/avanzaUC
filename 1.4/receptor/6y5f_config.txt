@@ -1,0 +1,9 @@
+receptor = ./6y5f_prep.pdbqt
+opencl_binary_path = /home/USER/Documents/Vina-GPU-2.1/AutoDock-Vina-GPU-2.1
+center_x = 14.3778
+center_y = -65.3926
+center_z = 17.4533
+size_x = 20
+size_y = 20
+size_z = 20
+thread = 1000
